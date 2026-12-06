@@ -3,8 +3,8 @@
 An Android Developer!
 
 - 🔭 I’m a distinction graduate from [Bangkit Academy 2022](https://www.linkedin.com/company/bangkit-academy/)
-- 🌱 I’m currently learning about Android and Big Data Analytics
-- 📫 How to reach me: alexander.bryan@student.umn.ac.id
+- 🌱 I’m currently working as an android developer at PT Bank Central Asia Tbk, developing myBCA Mobile for Android.
+- 📫 How to reach me: alexanderbryanw@gmail.com
 - ⚡ Fun fact: I have 3 cats
  
 <p align="left">
