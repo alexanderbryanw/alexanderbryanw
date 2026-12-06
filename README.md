@@ -16,4 +16,4 @@ An Android Developer!
 
 ### Reach me on
 - <a href="www.linkedin.com/in/alexanderbryanw">LinkedIn</a>
-- alexander.bryan@student.umn.ac.id
+- alexanderbryanw@gmail.com
